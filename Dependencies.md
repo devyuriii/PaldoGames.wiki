@@ -6,15 +6,15 @@
 @prisma-client
 
 ## CSS 관련
-"@fortawesome/fontawesome-free"
-"@fortawesome/fontawesome-svg-core"
-"@fortawesome/free-brands-svg-icons"
-"@fortawesome/free-regular-svg-icons"
-"@fortawesome/free-solid-svg-icons"
-"@fortawesome/react-fontawesome"
-"react-lottie-player"
-"react-spinners"
-"styled-components"
+"@fortawesome/fontawesome-free" <br>
+"@fortawesome/fontawesome-svg-core"<br>
+"@fortawesome/free-brands-svg-icons"<br>
+"@fortawesome/free-regular-svg-icons"<br>
+"@fortawesome/free-solid-svg-icons"<br>
+"@fortawesome/react-fontawesome"<br>
+"react-lottie-player"<br>
+"react-spinners"<br>
+"styled-components"<br>
 
 ## Next.js Authentication
 "@next-auth/prisma-adapter"
